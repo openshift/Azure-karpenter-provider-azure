@@ -62,7 +62,7 @@ require (
 	sigs.k8s.io/karpenter v1.15.1
 )
 
-replace sigs.k8s.io/karpenter => github.com/openshift/kubernetes-sigs-karpenter v0.0.0-20261126060421-da8f5a72f0e0
+replace sigs.k8s.io/karpenter => github.com/linkvt/kubernetes-sigs-karpenter v0.0.0-20261204135911-2d91f49b35f8
 
 require (
 	cel.dev/expr v0.25.2 // indirect
